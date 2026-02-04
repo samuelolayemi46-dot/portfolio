@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <style type="text/css">
+        *{
+            text-decoration: none;
+
+        }
+        .navbar{
+            background: crimson;
+            font-family: calibri;
+            padding-right: 35px;
+            padding-left: 35px;
+        }
+        .navdiv{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+        .logo a{
+            font-size: 35px;
+            font-weight: 600px;
+            color: white;
+        }
+        li{
+            list-style: none;
+            display: inline-block;
+            gap: 50px;
+        }
+        li a{
+            color: yellow;
+            font-size: 18px;
+            font-weight: bold;
+            margin-right: 30px;
+
+        }
+        button{
+            background-color: black;
+            margin-left: 10px;
+            border-radius: 10px;
+            padding: 10px;
+            width: 90px;
+
+        }
+        button a {
+            color: white;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <nav class="navdiv">
+        <div class="logo"><a href="#">Vegas54</a></div>
+        <ul>
+            <li><a href="#">Home</a></li> 
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <button><a href="#">Signin</a></button> 
+            <button><a href="#">Signup</a></button>
+
+
+        </ul>
+    </nav>
+</body>
+</html>

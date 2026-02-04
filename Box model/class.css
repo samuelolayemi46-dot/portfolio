@@ -1,0 +1,37 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+.navbar{
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    padding: 10px 60px;
+    margin-bottom: 20px;
+
+}
+.link1 {
+display: flex;
+gap: 50px;
+padding: 10px;
+text-decoration: none;
+list-style: none;
+padding-right: 60px;
+}
+.link2{
+display: flex;
+gap: 20px;
+padding: 10px;
+text-decoration: none;
+list-style: none;
+}
+.link1 li a{
+    color: white;
+    text-decoration: none;
+}
+.link2 li a{
+    color: white;
+    text-decoration: none;
+}
