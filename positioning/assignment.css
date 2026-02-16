@@ -1,0 +1,73 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.header{
+    margin-left: 32%;
+    display: inline-block;
+    margin-top: 50px;
+    font-size: 70px;
+    font-weight: 200px;
+}
+.high{
+    color: yellow;
+    font-size: 40px;
+
+}
+.high button{
+    background-color: #d99126;
+    font-size: 30px;
+}
+img{
+    width: 200px;
+    margin-left: 550px;
+    margin-top: 12%;
+}
+.absolute{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+}
+#absolute1{
+    left: 500px;
+}
+#absolute2{
+    left: 480px;
+    top: 350px;
+}
+#absolute3{
+    left: 440px;
+    top: 470px;
+}
+#absolute4{
+    left: 450px;
+    top: 400px;
+}
+#absolute5{
+    left: 450px;
+    top: 545px;
+}
+#absolute6{
+    left: 750px;
+}
+#absolute7{
+    left: 750px;
+    top: 350px;
+}
+#absolute8{
+    left: 800px;
+    top: 415px ;
+}
+#absolute9{
+    left: 820px;
+    top: 475px;
+
+}
+#absolute10{
+    left: 810px;
+    top: 550px; 
+}
+
+
+

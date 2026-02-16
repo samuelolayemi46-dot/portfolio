@@ -1,0 +1,17 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.navbar img{
+    width: 150px;
+}
+.navbar{
+    display: flex;
+    background-color: red;
+    padding: 15px 60px;
+    justify-content: space-between;
+}
+.nav-links{
+    margin-right: 50px;
+}

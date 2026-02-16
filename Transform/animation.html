@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .animation{
+            animation: name duration timing-function delay iteration-count direction fill-mode;
+            animation-name: porche;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: normal;
+            animation-fill-mode: none;
+
+        }
+        @keyframes porche {
+            from{
+                transform: translate(0,0);
+                /* background-color: red; */
+            }
+            to{
+                transform: translate(100%);
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>ANIMATION</h1>
+    <div class="animation" >
+        <img src="image/porche.jpg" alt="">
+    </div>
+</body>
+</html>
